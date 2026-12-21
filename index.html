@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Grand Table | Fine Dining</title>
+<meta name="description" content="Discover exceptional food and fine dining at The Grand Table. Explore our menu and reserve your table.">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#10100e;color:#f8f2e7;font-family:Georgia,serif}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #373329;position:sticky;top:0;background:#10100e;z-index:10}
+.logo{font-size:23px;color:#d5b36b;letter-spacing:2px}
+nav a{color:#eee;text-decoration:none;margin-left:22px;font-size:14px}
+nav a:hover{color:#d5b36b}
+.hero{min-height:570px;display:flex;align-items:center;padding:80px 10%;background:linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.25)),url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1800') center/cover}
+.hero-content{max-width:600px}
+.eyebrow{color:#d5b36b;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(45px,7vw,78px);line-height:1.05;margin:22px 0}
+p{line-height:1.8;color:#c8c2b7}
+.btn{display:inline-block;margin-top:28px;padding:15px 26px;background:#d5b36b;color:#17130b;text-decoration:none;font-size:13px;letter-spacing:1px}
+section{padding:85px 10%}
+.section-title{text-align:center;font-size:38px;margin:15px 0 40px}
+.intro{text-align:center;max-width:650px;margin:auto}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.food{background:#1b1a16;padding-bottom:20px}
+.food img{width:100%;height:210px;object-fit:cover}
+.food h3,.food p{margin:14px 18px}
+.price{color:#d5b36b}
+.about{background:#1b1a16;text-align:center}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gallery img{width:100%;height:230px;object-fit:cover}
+.reservation{text-align:center;background:#242017}
+footer{text-align:center;padding:35px;border-top:1px solid #373329;color:#aaa}
+@media(max-width:700px){
+header{flex-direction:column;gap:15px}
+nav a{margin:0 7px;font-size:12px}
+.menu-grid{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr 1fr}
+.hero{min-height:480px}
+section{padding:65px 7%}
+}
+</style>
+</head>
+
+<body>
+<header>
+<div class="logo">THE GRAND TABLE</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow">WELCOME TO FINE DINING</div>
+<h1>Where Every Meal Becomes A Memory.</h1>
+<p>Discover exceptional flavours, elegant dining and unforgettable moments at The Grand Table.</p>
+<a class="btn" href="#menu">EXPLORE OUR MENU</a>
+</div>
+</div>
+
+<section id="about">
+<div class="intro">
+<div class="eyebrow">OUR STORY</div>
+<h2 class="section-title">A Taste Of Excellence</h2>
+<p>We believe great food brings people together. Our restaurant combines carefully selected ingredients, creative cooking and warm hospitality to create a memorable experience.</p>
+</div>
+</section>
+
+<section id="menu">
+<div class="eyebrow" style="text-align:center">DISCOVER OUR SPECIALTIES</div>
+<h2 class="section-title">Our Signature Menu</h2>
+<div class="menu-grid">
+<div class="food">
+<img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=700" alt="Steak dish">
+<h3>Classic Steak</h3>
+<p>Perfectly prepared signature steak.</p>
+<p class="price">Rs. 2,800</p>
+</div>
+<div class="food">
+<img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700" alt="Pasta dish">
+<h3>Creamy Pasta</h3>
+<p>Rich and delicious Italian pasta.</p>
+<p class="price">Rs. 1,450</p>
+</div>
+<div class="food">
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700" alt="Pizza">
+<h3>Signature Pizza</h3>
+<p>Freshly baked with special toppings.</p>
+<p class="price">Rs. 1,800</p>
+</div>
+</div>
+</section>
+
+<section class="about" id="gallery">
+<div class="eyebrow">A VISUAL EXPERIENCE</div>
+<h2 class="section-title">Our Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700" alt="Fine dining">
+<img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=700" alt="Restaurant food">
+<img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=700" alt="Restaurant interior">
+</div>
+</section>
+
+<section class="reservation" id="contact">
+<div class="eyebrow">JOIN US TODAY</div>
+<h2 class="section-title">Reserve Your Experience</h2>
+<p>We look forward to welcoming you.</p>
+<a class="btn" href="https://wa.me/923001234567">BOOK A TABLE ON WHATSAPP</a>
+<p style="margin-top:25px">Replace this demo WhatsApp number with your restaurant's number.</p>
+</section>
+</main>
+
+<footer>
+<p>THE GRAND TABLE · FINE DINING</p>
+<p>© 2026 The Grand Table. All rights reserved.</p>
+</footer>
+</body>
+</html>
